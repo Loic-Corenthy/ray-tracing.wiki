@@ -5,6 +5,10 @@
 **Scene 0**
 ![Render scene 0 - 1 red sphere with white specular](https://github.com/Loic-Corenthy/ray-tracing/blob/feature/multi-threading-improvements/rendered%20test%20scenes/scene%200%20-%20single%20thread%20-%200_79677%20seconds.png)
 
+|Single thread|Multi threading 1|Multi threading 2|
+|---|---|---|
+| 0.80 s | ? | ? |
+
 **Scene 1**
 ![Rendered scene 1 - 3 spheres (red, green and blue) with reflection](https://github.com/Loic-Corenthy/ray-tracing/blob/feature/multi-threading-improvements/rendered%20test%20scenes/scene%201%20-%20single%20thread%20-%202_20133%20seconds.png)
 
