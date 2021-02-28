@@ -1,6 +1,11 @@
 # Welcome to the ray-tracing wiki!
 
-## Illustration of the different test scenes
+## Illustration of the different test scenes and render durations
+
+For each test scene, a render (1920 x 1080) is shown. The table below each illustration highlight render duration for different implementations:
+* Single thread
+* First attempt with multi threading (creating a thread for each pixel by batches of #_number of cores_ on the computer)
+* Second attempt with multi threading (TBD)
 
 ### Scene 0
 ![Render scene 0 - 1 red sphere with white specular](https://github.com/Loic-Corenthy/ray-tracing/blob/feature/multi-threading-improvements/rendered%20test%20scenes/scene%200%20-%20single%20thread%20-%200_79677%20seconds.png)
