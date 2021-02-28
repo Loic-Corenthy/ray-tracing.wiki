@@ -3,3 +3,4 @@
 Illustration of the different test scenes
 
 
+![](/test.jpg)
