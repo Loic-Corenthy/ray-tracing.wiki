@@ -3,4 +3,4 @@
 Illustration of the different test scenes
 
 
-[[https://github.com/Loic-Corenthy/ray-tracing/rendered\ test\ scenes/scene\ 0\ -\ single\ thread\ -\ 0_79677\ seconds.png|alt=render of scene 0]]
+[[https://github.com/Loic-Corenthy/ray-tracing/rendered%20test%20scenes/scene%200%20-%20single%20thread%20-%200_79677%20seconds.png|alt=render of scene 0]]
