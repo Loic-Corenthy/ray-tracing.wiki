@@ -39,7 +39,7 @@ For each test scene, a render (1920 x 1080) is shown. The table below each illus
 
 |Single thread|Multi threading 1|Multi threading 2|
 |---|---|---|
-| 13.65 s | ? | ? |
+| 13.65 s | 53.43 | ? |
 
 ***
 
@@ -48,7 +48,7 @@ For each test scene, a render (1920 x 1080) is shown. The table below each illus
 
 |Single thread|Multi threading 1|Multi threading 2|
 |---|---|---|
-| 9.55 s | ? | ? |
+| 9.55 s | 48.18 | ? |
 
 ***
 
@@ -57,7 +57,7 @@ For each test scene, a render (1920 x 1080) is shown. The table below each illus
 
 |Single thread|Multi threading 1|Multi threading 2|
 |---|---|---|
-| 5.97 s | ? | ? |
+| 5.97 s | 46.93 | ? |
 
 ***
 
@@ -66,7 +66,7 @@ For each test scene, a render (1920 x 1080) is shown. The table below each illus
 
 |Single thread|Multi threading 1|Multi threading 2|
 |---|---|---|
-| 58.59 s | ? | ? |
+| 58.59 s | 86.54 | ? |
 
 ***
 
@@ -75,7 +75,7 @@ For each test scene, a render (1920 x 1080) is shown. The table below each illus
 
 |Single thread|Multi threading 1|Multi threading 2|
 |---|---|---|
-| 223.10 s | ? | ? |
+| 223.10 s | 239.05 | ? |
 
 ***
 
@@ -84,7 +84,7 @@ For each test scene, a render (1920 x 1080) is shown. The table below each illus
 
 |Single thread|Multi threading 1|Multi threading 2|
 |---|---|---|
-| 3.37 s | ? | ? |
+| 3.37 s | 46.04 | ? |
 
 ***
 
@@ -93,7 +93,7 @@ For each test scene, a render (1920 x 1080) is shown. The table below each illus
 
 |Single thread|Multi threading 1|Multi threading 2|
 |---|---|---|
-| 74.01 s | ? | ? |
+| 74.01 s | 123.74 | ? |
 
 ***
 
@@ -102,7 +102,7 @@ For each test scene, a render (1920 x 1080) is shown. The table below each illus
 
 |Single thread|Multi threading 1|Multi threading 2|
 |---|---|---|
-| 56.09 s | ? | ? |
+| 56.09 s | 76.53 | ? |
 
 ***
 
@@ -111,7 +111,7 @@ For each test scene, a render (1920 x 1080) is shown. The table below each illus
 
 |Single thread|Multi threading 1|Multi threading 2|
 |---|---|---|
-| 6.78 s | ? | ? |
+| 6.78 s | 47.73 | ? |
 
 ***
 
@@ -120,7 +120,7 @@ For each test scene, a render (1920 x 1080) is shown. The table below each illus
 
 |Single thread|Multi threading 1|Multi threading 2|
 |---|---|---|
-| 6.85 s | ? | ? |
+| 6.85 s | 47.40 | ? |
 
 ***
 
@@ -129,7 +129,7 @@ For each test scene, a render (1920 x 1080) is shown. The table below each illus
 
 |Single thread|Multi threading 1|Multi threading 2|
 |---|---|---|
-| 3.16 s | ? | ? |
+| 3.16 s | 45.22 | ? |
 
 ***
 
@@ -138,7 +138,7 @@ For each test scene, a render (1920 x 1080) is shown. The table below each illus
 
 |Single thread|Multi threading 1|Multi threading 2|
 |---|---|---|
-| 2773.3 s | ? | ? |
+| 2773.3 s | 619.86 | ? |
 
 ***
 
@@ -147,4 +147,4 @@ For each test scene, a render (1920 x 1080) is shown. The table below each illus
 
 |Single thread|Multi threading 1|Multi threading 2|
 |---|---|---|
-| 2744.95 s | ? | ? |
+| 2744.95 s | 628.706 | ? |
