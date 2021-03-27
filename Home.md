@@ -1,11 +1,33 @@
 # Welcome to the ray-tracing wiki!
 
-## Illustration of the different test scenes and render durations
+## Illustration of the different test scenes and render duration
 
-For each test scene, a render (1920 x 1080) is shown. The table below each illustration highlight render duration for different implementations:
-* Single thread
-* First attempt with multi threading (creating a thread for each pixel by batches of #_number of cores_ on the computer)
-* Second attempt with multi threading (TBD)
+As mentioned in the readme, I decided to have a play with multi threading rendering with this code. The following subsections describe how the results in the section below were obtained.
+
+### Single thread
+The original implementation.
+
+### Multi threading 1
+The first attempt with multi threading simply created batches of #_number of cores_ threads to directly into the rendering loop. So, for example, for 10 cores available, it would create 10 threads, compute the color of 10 pixels, kill those threads, and start again until all pixels are coloured.
+
+In the very simples cases, this implementation was pretty slow but in the most "complex" cases, it was faster than single thread rendering.
+
+The main problem was that implementation didn't take synchronisation between threads into account so the results were not correct, see example below.
+
+
+### Multi threading 2
+In the second implementation, [scoped_lock](https://en.cppreference.com/w/cpp/thread/scoped_lock) where used in the renderable primitives to prevent data race and ensure correct results. The rendering methods has also been updated to create all the threads at the beginning and have them running until the whole image is rendered.
+
+This second implementation always rendered a correct image. However, it was sometimes slower than single thread rendering or multi threading 1.
+
+### Multi threading 3
+In the third implementation, I removed the scoped_lock from the renderable primitives and made the Color class member [atomic](https://en.cppreference.com/w/cpp/atomic/atomic) instead. This proved to also work, speeding up the rendering. I also assigned smaller batches of pixels to each thread. This was to avoid having some threads finishing their batch early and do nothing until all the other threads were done with their batches. For these results, the batches were arbitrarily divided by 10 compared with multi threading 2.
+
+This third implementation always rendered a correct image and was also consistently similar or faster than the previous attempts.
+
+## Results
+
+For each test scene, a render (1920 x 1080) is shown. The table below each illustration highlights the render duration for the cases above mentioned.
 
 ### Scene 0
 ![Render scene 0 - 1 red sphere with white specular](https://github.com/Loic-Corenthy/ray-tracing/blob/main/rendered%20test%20scenes/scene%200%20-%20single%20thread%20-%200_79677%20seconds.png)
