@@ -14,6 +14,9 @@ In the very simples cases, this implementation was pretty slow but in the most "
 
 The main problem was that implementation didn't take synchronisation between threads into account so the results were not correct, see example below.
 
+<p align="center">
+<img src="https://github.com/Loic-Corenthy/ray-tracing/blob/main/rendered%20test%20scenes/Scene%2012%20bug%20multithreading.png" width="480" height="270">
+</p>
 
 ### Multi threading 2
 In the second implementation, [scoped_lock](https://en.cppreference.com/w/cpp/thread/scoped_lock) where used in the renderable primitives to prevent data race and ensure correct results. The rendering methods has also been updated to create all the threads at the beginning and have them running until the whole image is rendered.
